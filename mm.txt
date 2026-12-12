@@ -1,0 +1,27 @@
+Tôi đang học lập trình Dart và sử dụng Flutter. Tôi được thầy giao bài tập với các yêu cầu sau:
+
+Hoàn thành bài Lab đã được học trên lớp.
+Hoàn thiện ứng dụng hiển thị danh sách sản phẩm bằng dữ liệu lấy từ JSON hoặc API.
+Liên kết danh sách sản phẩm với trang chi tiết sản phẩm.
+
+Hãy giúp tôi xây dựng và hoàn thiện một ứng dụng bán hàng bằng Flutter theo các yêu cầu:
+
+Sử dụng Dart và Flutter.
+Tạo giao diện danh sách sản phẩm đẹp, hiện đại, dễ sử dụng.
+Lấy dữ liệu sản phẩm từ JSON hoặc API.
+Hiển thị hình ảnh, tên sản phẩm, giá và mô tả.
+Khi nhấn vào một sản phẩm, chuyển sang màn hình chi tiết của đúng sản phẩm đó.
+Trang chi tiết hiển thị đầy đủ thông tin sản phẩm.
+Sử dụng Navigator để điều hướng giữa các màn hình.
+Tổ chức code thành các file riêng biệt, rõ ràng, dễ hiểu.
+Viết code hoàn chỉnh, có thể chạy được.
+Hướng dẫn cách tạo project, cài đặt thư viện và chạy ứng dụng.
+Giải thích chức năng từng file và từng đoạn code.
+
+Lưu ý:
+
+Không bỏ qua bất kỳ yêu cầu nào.
+Không chỉ viết giao diện mẫu mà phải xử lý dữ liệu JSON/API thực tế.
+Code phải phù hợp với người mới học Dart/Flutter.
+Hướng dẫn từng bước từ đầu đến khi hoàn thành sản phẩm.
+Nếu thiếu thông tin, hãy hỏi tôi trước khi tự ý đưa ra giả định.
